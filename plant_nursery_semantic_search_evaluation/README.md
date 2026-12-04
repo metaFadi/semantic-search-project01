@@ -1,3 +1,13 @@
+
+---
+title: Plant Nursery Semantic Search
+emoji: 🌱
+colorFrom: green
+colorTo: blue
+sdk: docker
+app_port: 7860
+---
+
 # Plant Nursery Semantic Search & Evaluation
 
 A GitHub-ready Streamlit application using the supplied plant corpus, 50 research queries and qrels.
